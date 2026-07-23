@@ -1,0 +1,6 @@
+{
+  "name": "ScholarMind AI",
+  "description": "AI-powered educational platform for academic writing, research methodology, scholarship finder, citation generator, and career tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
